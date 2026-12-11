@@ -27,7 +27,7 @@ Changed to CachyOS using Limine as bootloader and btrfs.
 - fcitx5-im
 - fcitx5-mozc
 - vivaldi
-- paru
+- yay
 - lact
 - cdemu-client
 - mpv
